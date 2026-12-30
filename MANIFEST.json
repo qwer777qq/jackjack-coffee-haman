@@ -1,5 +1,5 @@
 {
-  "version": "v2026.12.30.3",
+  "version": "v2026.12.30.4",
   "title": "짹짹커피 함안점 포털별 상세 프롬프트 인수인계",
   "github_metadata_checked_at": "2026-12-30T17:56:11+09:00",
   "included": [
@@ -106,8 +106,8 @@
     },
     {
       "path": "docs/99_전체_프롬프트_모음.md",
-      "sha256": "9debf28682fd46e8b6b948e7d83e4c7d7b47292b06d3a3c97ff05be51d566560",
-      "bytes": 237386
+      "sha256": "cbb93dcf12c2e73710f83f9724d0bc7e3daae811e64e3ab0e7a5834ee60c2477",
+      "bytes": 239256
     },
     {
       "path": "ENVIRONMENT.md",
@@ -116,13 +116,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "50f0e94993532fc93de375095e9eeb97e37c932259c03dbca1a20add4fd9eb79",
-      "bytes": 4937
+      "sha256": "6578427f4b994c805148f6feeeef4053d5c4a3454371b12f39d7aaed16a2b942",
+      "bytes": 5074
     },
     {
       "path": "docs/96_TTS_톤_실제청취_검수.md",
-      "sha256": "d52dac739e9b983223a75b9c944397a15f7e0911adb0582468656f0857123402",
-      "bytes": 6373
+      "sha256": "1f793181444f5711f893a3b10088b82fbda398478c37ae7d60735ddcbbd84d78",
+      "bytes": 8243
     }
   ]
 }

@@ -4,13 +4,13 @@
 
 ## 바로 내려받기
 
-- **[전체 프롬프트 ZIP 다운로드](https://github.com/qwer777qq/jackjack-coffee-haman/releases/download/v2026.12.30.3/jackjack-coffee-haman-prompts-v2026.12.30.3.zip)**
+- **[전체 프롬프트 ZIP 다운로드](https://github.com/qwer777qq/jackjack-coffee-haman/releases/download/v2026.12.30.4/jackjack-coffee-haman-prompts-v2026.12.30.4.zip)**
 - [최신 배포 페이지](https://github.com/qwer777qq/jackjack-coffee-haman/releases/latest)
 - [전체 프롬프트 한 파일](docs/99_전체_프롬프트_모음.md)
 - [사용 안내](docs/00_사용안내.md)
 - [다른 PC에서 사용하는 방법](ENVIRONMENT.md)
 
-MD20개와 환경설정 안내를 포함합니다. v3에는 TTS 톤 재제작·오디션/최종 믹스 실제 청취 기준과 복붙 지시문을 보강했습니다. GitHub 계정 로그인 없이 공개 문서를 읽고 ZIP을 받을 수 있습니다.
+MD20개와 환경설정 안내를 포함합니다. v4에는 TTS 톤·실제 청취 기준과 복붙 지시문, 레퍼런스의 남은 두 구간을 실제로 들은 추가 근거를 포함합니다. 전체 내용을 구간별로 확인한 기록이며 단일 연속 전편 청취 기록은 아닙니다. GitHub 계정 로그인 없이 공개 문서를 읽고 ZIP을 받을 수 있습니다.
 
 ## 사용 순서
 
@@ -59,4 +59,4 @@ MD20개와 환경설정 안내를 포함합니다. v3에는 TTS 톤 재제작·�
 - 이 저장소는 프롬프트·문서 배포용이며 검색 API·생성 모델·게시 권한을 제공하는 실행 앱이 아닙니다.
 - 개인 PC 경로는 예시 경로로 바꿨습니다. 비밀번호·인증 코드·토큰·API 키·개인 미디어·실조회 원자료는 포함하지 않았습니다.
 
-버전: `v2026.12.30.3`. 문서 파일 무결성 목록은 [MANIFEST.json](MANIFEST.json)을 참고하세요.
+버전: `v2026.12.30.4`. 문서 파일 무결성 목록은 [MANIFEST.json](MANIFEST.json)을 참고하세요.
