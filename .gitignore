@@ -1,0 +1,12 @@
+# Documentation-only repository
+.env
+.env.*
+*.dpapi
+*.pem
+*.key
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+__pycache__/
