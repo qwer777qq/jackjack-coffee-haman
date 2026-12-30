@@ -1,9 +1,9 @@
 {
-  "version": "v2026.12.30.2",
+  "version": "v2026.12.30.3",
   "title": "짹짹커피 함안점 포털별 상세 프롬프트 인수인계",
   "github_metadata_checked_at": "2026-12-30T17:56:11+09:00",
   "included": [
-    "19 Markdown prompt documents",
+    "20 Markdown prompt documents",
     "README",
     "environment guide"
   ],
@@ -91,23 +91,23 @@
     },
     {
       "path": "docs/93_영상제작_상세프롬프트.md",
-      "sha256": "b8f38345f8a7d6ad7ecab997ba8424e849df2745fbed32b5e410fc285c7e1826",
-      "bytes": 4648
+      "sha256": "f8917b988e9ec40f47a58f83b4a960def4af6960a586c4d6def8785580122f1f",
+      "bytes": 5385
     },
     {
       "path": "docs/94_검수_배포대장_양식.md",
-      "sha256": "a47abd16546172de99e7b9522515c0afb61e125b6374911f29805383694ffe27",
-      "bytes": 1811
+      "sha256": "55fbbedd879d7bbccae7394538e66a4d5a7a50fb294ce23d8ba89ae6267afe44",
+      "bytes": 2169
     },
     {
       "path": "docs/95_다음콘텐츠_링크_뮤즈피클_인계.md",
-      "sha256": "1f5b1fad85c4a2301072cc899a3123b03c12f3903219b30efd1b105daa2d9c7f",
-      "bytes": 6074
+      "sha256": "e51e41735320158beb196e48e362644d42922feb771009ce98615b918ab60431",
+      "bytes": 6477
     },
     {
       "path": "docs/99_전체_프롬프트_모음.md",
-      "sha256": "2cd7454e66164b655561ebe93bc76a02429c35416c33befab2bcfd147435f092",
-      "bytes": 229597
+      "sha256": "9debf28682fd46e8b6b948e7d83e4c7d7b47292b06d3a3c97ff05be51d566560",
+      "bytes": 237386
     },
     {
       "path": "ENVIRONMENT.md",
@@ -116,8 +116,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "1f9a4627683097a614424a327a44a9d2c2a6b2cd5f718a927b27bf7c25fc1460",
-      "bytes": 4729
+      "sha256": "50f0e94993532fc93de375095e9eeb97e37c932259c03dbca1a20add4fd9eb79",
+      "bytes": 4937
+    },
+    {
+      "path": "docs/96_TTS_톤_실제청취_검수.md",
+      "sha256": "d52dac739e9b983223a75b9c944397a15f7e0911adb0582468656f0857123402",
+      "bytes": 6373
     }
   ]
 }
