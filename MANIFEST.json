@@ -1,9 +1,9 @@
 {
-  "version": "v2026.12.30.1",
+  "version": "v2026.12.30.2",
   "title": "짹짹커피 함안점 포털별 상세 프롬프트 인수인계",
   "github_metadata_checked_at": "2026-12-30T17:56:11+09:00",
   "included": [
-    "18 Markdown prompt documents",
+    "19 Markdown prompt documents",
     "README",
     "environment guide"
   ],
@@ -16,68 +16,68 @@
   "files": [
     {
       "path": "docs/00_사용안내.md",
-      "sha256": "4b4ccd475335621f0983429fc9d0557a1f147b6dcce1c9054a7a1e280c1e4475",
-      "bytes": 4551
+      "sha256": "851c70c986c0e2aa4fb59017defe3c6444ed4410eb3af63807c900637e801c43",
+      "bytes": 5255
     },
     {
       "path": "docs/01_네이버_블로그.md",
-      "sha256": "1235aeac41b0d6cea5637dde2072ed0370e953a8306ba247a43e0436c5c6cc6a",
-      "bytes": 16598
+      "sha256": "f2d88ba3d10ee3049b263f7587d7e97ae83f849ba3f3972f41f4d86bfaa440f4",
+      "bytes": 17667
     },
     {
       "path": "docs/02_네이버_카페.md",
-      "sha256": "07a5ba1815c97a39fcc894e6b39c58f2c1ebdc0d7a663713797d890490d663bb",
-      "bytes": 16483
+      "sha256": "cf28e31a7c651890bcc43cc24d4ae27abb1b65d004fe38c04adc1ce7622cec76",
+      "bytes": 17552
     },
     {
       "path": "docs/03_스마트플레이스.md",
-      "sha256": "ec1be12caf39c915d06b8559ca83fda8b4f14e1d1d34f4727f395ae0f2e22adc",
-      "bytes": 16412
+      "sha256": "96dde377647d3e30ca3af16e2d9b3bc401a5fa7124051606d2a8077cdc15a819",
+      "bytes": 17481
     },
     {
       "path": "docs/04_네이버_클립.md",
-      "sha256": "5983b5e245cdca36ca7502b4b6129059f5637f57f54270bb6dd82d07795f8ba7",
-      "bytes": 16145
+      "sha256": "7870d194ad1f27234a2b0a647d331732886bf9b3a62d097238aa959da80077fa",
+      "bytes": 17214
     },
     {
       "path": "docs/05_유튜브_쇼츠.md",
-      "sha256": "14e50cbbaccafc569cd9f4a6c5bced63956d3a74f235c0d5930301a6c8532971",
-      "bytes": 16317
+      "sha256": "3732e434c1ae49e73b394313e5daaa0f3db329d8c4c1989324e25f39c6eda0d1",
+      "bytes": 17386
     },
     {
       "path": "docs/06_인스타그램.md",
-      "sha256": "df76eca07f9dbf4592bfa4b473e713e5fcfe018d78fdc5e32d7bb93fe6b3bc1a",
-      "bytes": 16527
+      "sha256": "d53f7439888522ffb7ddc7cee2103dd2b5a3d4ee7ad38b65c4e711d6d01b787b",
+      "bytes": 17596
     },
     {
       "path": "docs/07_Threads.md",
-      "sha256": "da01321116f7b39855d40c8488a56660574366c0d00c16f8b77700f85104f280",
-      "bytes": 16118
+      "sha256": "fd66e1b7714c575ca11f406c36e8ce6f143312877aa79c7bd90ca517bd6d3f2b",
+      "bytes": 17187
     },
     {
       "path": "docs/08_당근.md",
-      "sha256": "383c9aff88466425fddeb83764aff28968081c00bcb7dd76af04d8ed9977cef4",
-      "bytes": 16727
+      "sha256": "9b917df9a599c19a3a665e2c00fbe14c2115785a7e36cc0f5f6b373c6dbd595e",
+      "bytes": 17796
     },
     {
       "path": "docs/09_구글_비즈니스.md",
-      "sha256": "ac58a23f33c279cfe5f24b6287fa88032ae4e98f9c0028911cc0fe73f4ddd815",
-      "bytes": 16456
+      "sha256": "d5c1e76355d900744898f83b6c737b0d66a29ffa62661d146ee100d8bbdddf81",
+      "bytes": 17525
     },
     {
       "path": "docs/10_카카오맵.md",
-      "sha256": "dab431b0d8306cf019deb7b8ad158228defca5924855b7d68a08c1b52f3666a6",
-      "bytes": 16324
+      "sha256": "6d93cee3092ca8e2ba2175767175df7b51cb32fbd8a7321ad830235bd7c12059",
+      "bytes": 17393
     },
     {
       "path": "docs/11_카카오톡_채널.md",
-      "sha256": "576be1801f9e8ebd8034d7e34c123c1c1317dd2777434e735ae87bd100fed64d",
-      "bytes": 17222
+      "sha256": "f9e02375354aef50a5921ab1d5e288a3c93c7f42238e9b4f4f767a448f54ab86",
+      "bytes": 18291
     },
     {
       "path": "docs/90_전체_프로세스_부서인계.md",
-      "sha256": "6467bf072a884d25e1b7978a4da634a3d8028e9d652e2760580cab9ac648d5c8",
-      "bytes": 4872
+      "sha256": "1614bf37ca1baeab191bcc46885ac8d34ef0eae6f64774216476d1c13e34f7c2",
+      "bytes": 5576
     },
     {
       "path": "docs/91_GitHub_버전_실행정보.md",
@@ -91,8 +91,8 @@
     },
     {
       "path": "docs/93_영상제작_상세프롬프트.md",
-      "sha256": "7b27526f6f87813e5ea4af03b6cec22a4803b22546918b4381d022a8614c8c82",
-      "bytes": 5426
+      "sha256": "b8f38345f8a7d6ad7ecab997ba8424e849df2745fbed32b5e410fc285c7e1826",
+      "bytes": 4648
     },
     {
       "path": "docs/94_검수_배포대장_양식.md",
@@ -100,9 +100,14 @@
       "bytes": 1811
     },
     {
+      "path": "docs/95_다음콘텐츠_링크_뮤즈피클_인계.md",
+      "sha256": "1f5b1fad85c4a2301072cc899a3123b03c12f3903219b30efd1b105daa2d9c7f",
+      "bytes": 6074
+    },
+    {
       "path": "docs/99_전체_프롬프트_모음.md",
-      "sha256": "a0e486149645a8758b46fbcae9f57774d023a176f37cabd5b1810df8368b0a87",
-      "bytes": 211047
+      "sha256": "2cd7454e66164b655561ebe93bc76a02429c35416c33befab2bcfd147435f092",
+      "bytes": 229597
     },
     {
       "path": "ENVIRONMENT.md",
@@ -111,8 +116,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "a16f5accdbc47c600bca0e7a02b3e7b5d95d0414be6cb7bea5324997042d02c7",
-      "bytes": 4338
+      "sha256": "1f9a4627683097a614424a327a44a9d2c2a6b2cd5f718a927b27bf7c25fc1460",
+      "bytes": 4729
     }
   ]
 }

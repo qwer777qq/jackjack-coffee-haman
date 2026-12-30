@@ -4,13 +4,13 @@
 
 ## 바로 내려받기
 
-- **[전체 프롬프트 ZIP 다운로드](https://github.com/qwer777qq/jackjack-coffee-haman/releases/download/v2026.12.30.1/jackjack-coffee-haman-prompts-v2026.12.30.1.zip)**
+- **[전체 프롬프트 ZIP 다운로드](https://github.com/qwer777qq/jackjack-coffee-haman/releases/download/v2026.12.30.2/jackjack-coffee-haman-prompts-v2026.12.30.2.zip)**
 - [최신 배포 페이지](https://github.com/qwer777qq/jackjack-coffee-haman/releases/latest)
 - [전체 프롬프트 한 파일](docs/99_전체_프롬프트_모음.md)
 - [사용 안내](docs/00_사용안내.md)
 - [다른 PC에서 사용하는 방법](ENVIRONMENT.md)
 
-MD18개와 환경설정 안내를 포함합니다. GitHub 계정 로그인 없이 공개 문서를 읽고 ZIP을 받을 수 있습니다.
+MD19개와 환경설정 안내를 포함합니다. GitHub 계정 로그인 없이 공개 문서를 읽고 ZIP을 받을 수 있습니다.
 
 ## 사용 순서
 
@@ -43,6 +43,9 @@ MD18개와 환경설정 안내를 포함합니다. GitHub 계정 로그인 없�
 - [검색 API·5~50km 확장 지시문](docs/92_검색API_반경확장_명령어.md)
 - [영상 제작 상세 프롬프트](docs/93_영상제작_상세프롬프트.md)
 - [검수·배포대장 양식](docs/94_검수_배포대장_양식.md)
+- [다음 콘텐츠 링크·메타 뮤즈/피클 인계](docs/95_다음콘텐츠_링크_뮤즈피클_인계.md)
+
+최신 제작 방식: **“다음 콘텐츠” 요청 → 확인한 원문·소재 링크 + 메타 뮤즈/피클 완성 프롬프트 → 사용자가 앱에서 영상 생성 → 결과 검수·보고**. 블로그·카페는 의미 단위 짧은 줄바꿈을 적용합니다.
 
 기본 순서: **실제 리뷰 또는 소재 → 영상 제작·보고 → 로그인 확인 → 사용자 업로드 지시 → 검색 API 조사 → 포털별 문안 → 게시·조회수 보고**.
 
@@ -55,4 +58,4 @@ MD18개와 환경설정 안내를 포함합니다. GitHub 계정 로그인 없�
 - 이 저장소는 프롬프트·문서 배포용이며 검색 API·생성 모델·게시 권한을 제공하는 실행 앱이 아닙니다.
 - 개인 PC 경로는 예시 경로로 바꿨습니다. 비밀번호·인증 코드·토큰·API 키·개인 미디어·실조회 원자료는 포함하지 않았습니다.
 
-버전: `v2026.12.30.1`. 문서 파일 무결성 목록은 [MANIFEST.json](MANIFEST.json)을 참고하세요.
+버전: `v2026.12.30.2`. 문서 파일 무결성 목록은 [MANIFEST.json](MANIFEST.json)을 참고하세요.
