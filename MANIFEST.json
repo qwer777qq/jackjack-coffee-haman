@@ -1,88 +1,97 @@
 {
-  "version": "v2026.12.30.4",
-  "title": "짹짹커피 함안점 포털별 상세 프롬프트 인수인계",
-  "github_metadata_checked_at": "2026-12-30T17:56:11+09:00",
+  "version": "v2026.12.31.1",
+  "title": "짹짹커피 함안점 포털별 상세 프롬프트·프로세스 인수인계",
+  "github_metadata_checked_at": "2026-12-31T11:46:00+09:00",
+  "operations_snapshot_at": "2026-12-30T22:42:00+09:00",
   "included": [
-    "20 Markdown prompt documents",
+    "23 Markdown prompt documents",
     "README",
-    "environment guide"
+    "environment guide",
+    "changelog",
+    "gitignore"
   ],
   "excluded": [
     "credentials",
     "personal media",
     "local private paths",
-    "raw search results"
+    "raw search results",
+    "private draft management URLs"
   ],
   "files": [
     {
       "path": "docs/00_사용안내.md",
-      "sha256": "851c70c986c0e2aa4fb59017defe3c6444ed4410eb3af63807c900637e801c43",
-      "bytes": 5255
+      "sha256": "b4cdb25f8a39b9d349551c4bcbaba74ca89602e24d64dbf4e1ffd34ea2aba8db",
+      "bytes": 5809
     },
     {
       "path": "docs/01_네이버_블로그.md",
-      "sha256": "f2d88ba3d10ee3049b263f7587d7e97ae83f849ba3f3972f41f4d86bfaa440f4",
-      "bytes": 17667
+      "sha256": "d216dc3b403630c98d3cb0355369d75ff3e2ae8be89de947d0f4fc907377cb36",
+      "bytes": 19551
     },
     {
       "path": "docs/02_네이버_카페.md",
-      "sha256": "cf28e31a7c651890bcc43cc24d4ae27abb1b65d004fe38c04adc1ce7622cec76",
-      "bytes": 17552
+      "sha256": "c20f5614c510e07856f3cdd5a625c990d0300c6fc22250fa6daa9f0f8edb2a60",
+      "bytes": 18706
     },
     {
       "path": "docs/03_스마트플레이스.md",
-      "sha256": "96dde377647d3e30ca3af16e2d9b3bc401a5fa7124051606d2a8077cdc15a819",
-      "bytes": 17481
+      "sha256": "950a66a1781b9942dc224df0d40132cfb786529e8437927b03f7602b3af38062",
+      "bytes": 18140
     },
     {
       "path": "docs/04_네이버_클립.md",
-      "sha256": "7870d194ad1f27234a2b0a647d331732886bf9b3a62d097238aa959da80077fa",
-      "bytes": 17214
+      "sha256": "b13952bee7455d923794ec1fb0405a674102f61a678ff2f494c8c4d4b2a3ce73",
+      "bytes": 18490
     },
     {
       "path": "docs/05_유튜브_쇼츠.md",
-      "sha256": "3732e434c1ae49e73b394313e5daaa0f3db329d8c4c1989324e25f39c6eda0d1",
-      "bytes": 17386
+      "sha256": "d45f9913e26eaa45e6fb7da27f372a28314e1d166c4181e03a8580f6c7ec5e9d",
+      "bytes": 18045
     },
     {
       "path": "docs/06_인스타그램.md",
-      "sha256": "d53f7439888522ffb7ddc7cee2103dd2b5a3d4ee7ad38b65c4e711d6d01b787b",
-      "bytes": 17596
+      "sha256": "662fd16b7f76a98a46956afc44b772b589efa821d90b0cb85d09416f65e8b85e",
+      "bytes": 18255
     },
     {
       "path": "docs/07_Threads.md",
-      "sha256": "fd66e1b7714c575ca11f406c36e8ce6f143312877aa79c7bd90ca517bd6d3f2b",
-      "bytes": 17187
+      "sha256": "96d36fc33140bfcf23e472f2bd445169ad5810ce1e3df642bde283d64e66598e",
+      "bytes": 17846
     },
     {
       "path": "docs/08_당근.md",
-      "sha256": "9b917df9a599c19a3a665e2c00fbe14c2115785a7e36cc0f5f6b373c6dbd595e",
-      "bytes": 17796
+      "sha256": "14601ee5e7f136064d5dacb49d9f5565637e47332b9125bf29e21b8c673e6dbe",
+      "bytes": 18455
     },
     {
       "path": "docs/09_구글_비즈니스.md",
-      "sha256": "d5c1e76355d900744898f83b6c737b0d66a29ffa62661d146ee100d8bbdddf81",
-      "bytes": 17525
+      "sha256": "92d5066a48111be7e7c84c5e3be2742156cb5187150d0406b7f5361008b2ca27",
+      "bytes": 18184
     },
     {
       "path": "docs/10_카카오맵.md",
-      "sha256": "6d93cee3092ca8e2ba2175767175df7b51cb32fbd8a7321ad830235bd7c12059",
-      "bytes": 17393
+      "sha256": "6a0c9e890d154d810c9d43af3d7636d6aadadda5466e324e8f3353e44a9ab8ae",
+      "bytes": 18052
     },
     {
       "path": "docs/11_카카오톡_채널.md",
-      "sha256": "f9e02375354aef50a5921ab1d5e288a3c93c7f42238e9b4f4f767a448f54ab86",
-      "bytes": 18291
+      "sha256": "5be6e79183296aab6d07794887f85d14173c5970aa4d783c0f93218123f70497",
+      "bytes": 19567
+    },
+    {
+      "path": "docs/12_프로필_배너_채널동선.md",
+      "sha256": "8483cb07a1936fafa2fc47a0d429d53591364712f3e4269844f5e14bca3b9cfb",
+      "bytes": 5538
     },
     {
       "path": "docs/90_전체_프로세스_부서인계.md",
-      "sha256": "1614bf37ca1baeab191bcc46885ac8d34ef0eae6f64774216476d1c13e34f7c2",
-      "bytes": 5576
+      "sha256": "8a521850ece3eebf1d3b1aa6badbbbe074cc630b4e68c2062929ff64dd56be35",
+      "bytes": 11577
     },
     {
       "path": "docs/91_GitHub_버전_실행정보.md",
-      "sha256": "c373e437e57a82801fbaea60a57438a4cb7ffa4c4cde01900dfa479762770fe2",
-      "bytes": 6601
+      "sha256": "33a55d027ce2d9eddaea4036f7dbb8a5450f746c2a865cffe88c391a84d7a440",
+      "bytes": 7802
     },
     {
       "path": "docs/92_검색API_반경확장_명령어.md",
@@ -96,8 +105,8 @@
     },
     {
       "path": "docs/94_검수_배포대장_양식.md",
-      "sha256": "55fbbedd879d7bbccae7394538e66a4d5a7a50fb294ce23d8ba89ae6267afe44",
-      "bytes": 2169
+      "sha256": "5d30ee6ea32122d4ddcc90e4b0987d4c06ab5dde84d11d13392c0e437ea3cf20",
+      "bytes": 3910
     },
     {
       "path": "docs/95_다음콘텐츠_링크_뮤즈피클_인계.md",
@@ -105,9 +114,29 @@
       "bytes": 6477
     },
     {
+      "path": "docs/96_TTS_톤_실제청취_검수.md",
+      "sha256": "1f793181444f5711f893a3b10088b82fbda398478c37ae7d60735ddcbbd84d78",
+      "bytes": 8243
+    },
+    {
+      "path": "docs/97_블로그_이미지_배너_자막교정_실행순서.md",
+      "sha256": "3df5d49fb7be22f91831e5f568804c26f49c95a8e7fe47c6990f668d771a0a98",
+      "bytes": 6999
+    },
+    {
+      "path": "docs/98_작업현황_완료_미완료_재개.md",
+      "sha256": "5f3e4d8696b10035d983ad2c63cc4a2a54ba48ebaa58f03ac971ae6d42ae420f",
+      "bytes": 7679
+    },
+    {
       "path": "docs/99_전체_프롬프트_모음.md",
-      "sha256": "cbb93dcf12c2e73710f83f9724d0bc7e3daae811e64e3ab0e7a5834ee60c2477",
-      "bytes": 239256
+      "sha256": "0a3aca0195e597246c2725fd8049cfc7e4a07543f89605de7abb9a1cd7602648",
+      "bytes": 279651
+    },
+    {
+      "path": "README.md",
+      "sha256": "034842a8047f436c30a98e4dd3bdc60622c89bcf429491e6e7eabf8bb798eb79",
+      "bytes": 5732
     },
     {
       "path": "ENVIRONMENT.md",
@@ -115,14 +144,14 @@
       "bytes": 3111
     },
     {
-      "path": "README.md",
-      "sha256": "6578427f4b994c805148f6feeeef4053d5c4a3454371b12f39d7aaed16a2b942",
-      "bytes": 5074
+      "path": "CHANGELOG.md",
+      "sha256": "2eb4664b398e3bf6bb909639bf263bead4ec5a2466232c66672110c4ad9f3f6b",
+      "bytes": 1328
     },
     {
-      "path": "docs/96_TTS_톤_실제청취_검수.md",
-      "sha256": "1f793181444f5711f893a3b10088b82fbda398478c37ae7d60735ddcbbd84d78",
-      "bytes": 8243
+      "path": ".gitignore",
+      "sha256": "6204079f8602d28e898075e7e90eb8aed494c5511b4dd1383cb523c018f79d5d",
+      "bytes": 119
     }
   ]
 }

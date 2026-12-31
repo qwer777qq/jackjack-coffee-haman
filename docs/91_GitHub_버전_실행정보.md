@@ -1,5 +1,22 @@
 # GitHub 버전·로컬 실행 정보
 
+
+## 2026-12-31 원격 메타데이터 재확인
+
+확인 시각: 2026-12-31 11:46 KST 무렵. 인증된 GitHub CLI/API로 아래 원격 메타데이터를 읽었다. 이 확인은 코드를 새로 실행·설치하거나 모든 로컬 체크아웃을 재검증한 것이 아니다.
+
+|저장소|확인 결과|
+|---|---|
+|qwer777qq/netflix|원격 HEAD `4251e3450f4d17817ec22b595de76148b0823596`|
+|qwer777qq/muse-pickle-cardnews-studio|원격 HEAD `4741db6375602fd39b3232da04ab5abf4cd7aa58`|
+|consolework/platform-keyword-strategy|원격 HEAD `c5b0a945cf01a7d23319c8868d194623154244eb`|
+|qwer777qq/goni-keyword|권한 있는 계정에서 비공개 저장소의 존재 확인. 이번에는 원격 HEAD·코드를 가져오지 않음|
+
+고니 키워드의 과거 공개 API404는 저장소 부재를 뜻하지 않는다. 일반 공개 독자는 접근 권한이 필요하다. 아래 `5764c86...`은2026-12-30에 확인한 로컬 HEAD이며 이번 원격 최신값으로 쓰지 않는다. 비공개 코드·인증값은 이 공개 배포에 포함하지 않는다.
+
+## 2026-12-30의 기존 로컬·고정 링크 확인 기록
+
+
 확인: 2026-12-30 17:56 KST. 공개 GitHub REST API의 저장소 기본 브랜치·커밋과 로컬 Git 상태를 읽기 전용으로 확인했다. 저장소 수정·업데이트·모델 설치·생성은 하지 않았다.
 
 | 역할 | GitHub | 확인한 SHA | 확인 범위 |
@@ -26,7 +43,7 @@
 - 로컬: `C:/Users/YOUR_USER/.codex/repos/goni-keyword`
 - 진입점: `C:/Users/YOUR_USER/.codex/skills/goni-keyword/scripts/run.py`
 - 역할: volume·related·benchmark·content·social·research 및 상태 점검의 공용 요청 라우팅.
-- 공개 API404이므로 원격 최신을 검증했다고 쓰지 않는다. 로컬 SHA와 공개 저장소 미확인을 분리한다.
+- 현재 권한 있는 계정에서 비공개 저장소의 존재만 재확인했다. 과거 로컬 SHA와 현재 원격 HEAD 검증을 분리하며 일반 공개 접근을 보장하지 않는다.
 - 검색 계정의 토큰이 있다고 게시 계정 권한까지 있다고 보지 않는다.
 
 ### 플랫폼 키워드 전략
